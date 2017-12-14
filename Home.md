@@ -21,9 +21,14 @@ e10sを有効化しない、有効化時もプロセス数を減らす:
   * http://kb.mozillazine.org/Browser.sessionhistory.max_total_viewers
 
 ## about:config リファレンス
-MozillaZine のリファレンスが充実している http://kb.mozillazine.org/About:config_entries
+MozillaZine のリファレンスが充実している
+
+* [MozillaZine KB - About:config entries](http://kb.mozillazine.org/About:config_entries)
 
 ## about:memory
 Firefox の仕様メモリ分析は about:memory で見るのが基本 (GC/CC 実行などの解放処理も)。その出力について詳しくは MDN 参照:
 
-https://developer.mozilla.org/en-US/docs/Mozilla/Performance/about:memory
+* [MDN - about:memory](https://developer.mozilla.org/en-US/docs/Mozilla/Performance/about:memory)
+
+## その他
+* [MDN - Memory reporting](https://developer.mozilla.org/en-US/docs/Mozilla/Performance/Memory_reporting)
