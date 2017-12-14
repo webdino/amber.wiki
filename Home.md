@@ -10,10 +10,13 @@ e10sを有効化しない、有効化時もプロセス数を減らす
   * http://www.erahm.org/2016/02/11/memory-usage-of-firefox-with-e10s-enabled/
 
 キャッシュ系の設定
+* nglayout.debug.disable_xul_fastload = true
 * browser.cache.memory.enable=false
   * http://kb.mozillazine.org/Browser.cache.memory.enable
-* browser.cache.offline.enable=false
+* browser.cache.memory.capacity = 0 / 2048 etc.
+  * http://kb.mozillazine.org/Browser.cache.memory.capacity
+* browser.cache.offline.enable = false
   * http://kb.mozillazine.org/Browser.cache.offline.enable
-* browser.sessionhistory.max_total_viewers=0
+* browser.sessionhistory.max_total_viewers = 0
   * http://kb.mozillazine.org/Browser.sessionhistory.max_total_viewers
 
