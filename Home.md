@@ -1,0 +1,18 @@
+Welcome to the amber wiki!
+
+## Firefox の config でメモリ使用量に影響がある (ありそう) なもの
+
+e10sを有効化しない、有効化時もプロセス数を減らす
+* browser.tabs.remote.autostart = false
+* browser.tabs.remote.autostart.2 = false
+* dom.ipc.processCount = 1
+  * https://www.ghacks.net/2016/07/22/multi-process-firefox/
+
+キャッシュ系の設定
+* browser.cache.memory.enable=false
+  * http://kb.mozillazine.org/Browser.cache.memory.enable
+* browser.cache.offline.enable=false
+  * http://kb.mozillazine.org/Browser.cache.offline.enable
+* browser.sessionhistory.max_total_viewers=0
+  * http://kb.mozillazine.org/Browser.sessionhistory.max_total_viewers
+
