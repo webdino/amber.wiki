@@ -7,6 +7,7 @@ e10sを有効化しない、有効化時もプロセス数を減らす
 * browser.tabs.remote.autostart.2 = false
 * dom.ipc.processCount = 1
   * https://www.ghacks.net/2016/07/22/multi-process-firefox/
+  * http://www.erahm.org/2016/02/11/memory-usage-of-firefox-with-e10s-enabled/
 
 キャッシュ系の設定
 * browser.cache.memory.enable=false
